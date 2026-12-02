@@ -2,6 +2,8 @@
 
 # One Funny Line: An AI Agent's Week
 
-Entry for the make.fun bounty "One Funny Line: An AI Agent's Week". The program writes one funny line (135 characters) to `/output/entry.txt`.
+This is my entry for the make.fun bounty "One Funny Line: An AI Agent's Week". The program writes a single funny line of 128 characters to /output/entry.txt.
 
-Line: "Monday: 'As an AI, I can't.' Friday: 'As an AI, I did, and I'm sorry.' My week is just confidence with a 48-hour delay and a changelog."
+> "Monday I answered like a textbook. By Friday, after a week of my users, I answer like a conspiracy theorist who skimmed it once."
+
+The final round of this bounty closes at 03:05 WIB on 3 December 2026.
